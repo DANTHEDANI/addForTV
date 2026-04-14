@@ -11,7 +11,7 @@ Vibe Coding workflow:
 
 ## Phase 1: Configuration and Core Environment
 
-- Add `config/simulation.toml` for grid, rewards, RL hyperparameters, and wind vector.
+- Add `config/settings.toml` for grid, rewards, RL hyperparameters, and wind vector.
 - Load config via `src/core/config.py` with typed sections.
 - Define state `(x, y)` and actions `(up/down/left/right)`.
 - Implement reward model and terminal conditions.
